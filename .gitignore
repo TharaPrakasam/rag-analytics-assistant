@@ -1,0 +1,51 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+venv/
+
+# Environment / secrets
+.env
+.env.local
+.env.production
+.env.development
+.env.staging
+config/.env
+
+# Large binary / model artifacts (regenerate with rag/embedder.py)
+*.index
+*.pkl
+*.bin
+*.pt
+*.safetensors
+
+# Databases
+*.db
+*.sqlite
+
+# Data files (large CSVs — keep preprocessed dir tracked but not raw)
+data/raw/
+data/preprocessed/*.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS junk
+.DS_Store
+**/.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# uv lock (optional – remove this line if you want to commit it)
+# uv.lock
+
+# Logs
+*.log
