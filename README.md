@@ -97,4 +97,4 @@ OPENAI_API_KEY=sk-...
 |-------|-------|
 | "What are the top 5 product categories by revenue?" | SQL |
 | "What do customers complain about most?" | RAG |
-| "List customer locations, delivered order counts, and customer reviews" | HYBRID |
+| "List  delivered order counts by state and detail customer reviews" | HYBRID |
