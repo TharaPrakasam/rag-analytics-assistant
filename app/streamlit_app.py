@@ -53,7 +53,7 @@ if query:
             context = retrieve(query)
             if context:
                 rag_result = analyze_reviews(query, context)
-                st.subheader("Insights")
+                st.subheader("RAG Insights")
                 st.write(rag_result)
             else:
                 st.warning("No RAG context found.")
