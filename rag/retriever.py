@@ -3,7 +3,7 @@ import os
 from sentence_transformers import SentenceTransformer
 from dotenv import load_dotenv
 from openai import OpenAI
-from config.config import TOP_K_RESULT, FAISS_INDEX_PATH, FAISS_METADATA_PATH, EMBDEDDING_MODEL
+from config.config import TOP_K_RESULT, MAX_TOKENS,EMBDEDDING_MODEL,LLM
 from rag.vector_store import load_vector_db
 
 load_dotenv()
@@ -42,7 +42,8 @@ def rag_answer(query):
     """
 
     response = client.chat.completions.create(
-        model="gpt-4",
+        model=LLM,
+        max_tokens=MAX_TOKENS,
         messages=[{"role": "user", "content": prompt}]
     )
 

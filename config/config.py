@@ -16,7 +16,7 @@ FAISS_INDEX_PATH = os.path.join(VECTORSTORE_DIR,"faiss.index")
 FAISS_METADATA_PATH = os.path.join(VECTORSTORE_DIR,"metadata.pkl")
 
 
-LLM = "gpt-4o"
+LLM = "gpt-4o-mini"
 MAX_TOKENS = 1024
 
 TOP_K_RESULT = 5

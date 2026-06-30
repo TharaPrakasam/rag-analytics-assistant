@@ -5,9 +5,9 @@ from sentence_transformers import SentenceTransformer
 
 import faiss
 from sql.db_connection import get_engine
-EMBDEDDING_MODEL = "all-MiniLM-L12-v2"
+from config.config import EMBDEDDING_MODEL,CHUNK_SIZE
 
-def chunk_text(text, chunk_size=200):
+def chunk_text(text, chunk_size):
     words = text.split()
     chunks = []
     for i in range(0, len(words), chunk_size):
@@ -34,7 +34,7 @@ def build_index():
         review_id = row['review_id']
         text = row['review_comment_message']
         
-        chunks = chunk_text(text, 200)
+        chunks = chunk_text(text, CHUNK_SIZE)
         
         for chunk_num, chunk in enumerate(chunks):
             chunked_reviews.append({
