@@ -1,0 +1,5 @@
+{"question": "What are the top 5 product categories by revenue?", "expected_route": "SQL", "expected_tables": ["order_items", "products"], "must_include": ["revenue"], "must_not_include": ["customer sentiment"]}
+{"question": "What do customers complain about most in reviews?", "expected_route": "RAG", "expected_tables": [], "must_include": ["review evidence"], "must_not_include": ["exact revenue"]}
+{"question": "List delivered order counts by state and detail customer reviews", "expected_route": "HYBRID", "expected_tables": ["orders", "customers"], "must_include": ["delivered", "state", "reviews"], "must_not_include": ["unsupported cause"]}
+{"question": "Which states have the highest average order value?", "expected_route": "SQL", "expected_tables": ["orders", "customers", "order_items"], "must_include": ["average order value", "state"], "must_not_include": ["review sentiment"]}
+{"question": "What positive themes appear in customer reviews?", "expected_route": "RAG", "expected_tables": [], "must_include": ["positive", "reviews"], "must_not_include": ["revenue ranking"]}
