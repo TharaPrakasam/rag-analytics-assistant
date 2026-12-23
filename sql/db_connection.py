@@ -1,7 +1,7 @@
 from sqlalchemy import create_engine
 def get_engine():
     user = "root"
-    password = "Xcet3661"
+    password = "*******"
     host = "localhost"
     db = "olist_ecommerce"
 
